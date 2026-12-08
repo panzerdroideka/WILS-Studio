@@ -1,4 +1,4 @@
-< WILS Studio >
+< WILS Image Preparation Studio >
 <img width="3200" height="1800" alt="Screenshot_20261208_133614" src="https://github.com/user-attachments/assets/c0df8f28-74ab-4dfe-86cb-e49e9e4a1b1b" />
 
 WILS Studio is a lightweight image analysis and export tool built in Python.
